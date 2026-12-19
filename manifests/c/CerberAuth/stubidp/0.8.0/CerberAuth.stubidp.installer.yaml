@@ -12,7 +12,7 @@ Installers:
       - RelativeFilePath: stubidp.exe
         PortableCommandAlias: stubidp
     InstallerUrl: https://github.com/cerberauth/stubidp/releases/download/v0.8.0/stubidp_Windows_x86_64.zip
-    InstallerSha256: 9ccce8e9a22fb49710a2a9e025067d081615eafe1fedf10b2f1fa4ffc4ac74e8
+    InstallerSha256: 532eb761d2af3934478d06bd3b7809bad35a8ad4193db0caba8431e08ac173bd
     UpgradeBehavior: uninstallPrevious
 ManifestType: installer
 ManifestVersion: 1.28.0
